@@ -8,3 +8,4 @@ docs/*.pptx
 
 .vercel
 .env*
+docs/*.docx
