@@ -38,8 +38,7 @@ One Figma Design file, named **Bidding Buddy — Aethermind 2026**.
 | `01 Cover` | Title board: product name, tagline, Team Byzantines, track, SDG 9.3 |
 | `02 Foundations` | Colour variables, type scale, spacing, the component set |
 | `03 Desktop` | The four desktop screens, left to right in user order |
-| `04 Mobile` | Tenders list + tender sheet at 390px (only these two) |
-| `05 Flow` | Prototype overview: the three-step journey, arrows labelled |
+| `04 Flow` | Prototype overview: the three-step journey, arrows labelled |
 | `99 Scratch` | Anything unfinished. Nothing on other pages may be half-built. |
 
 Frame order on `03 Desktop` matters — judges read left to right:
@@ -52,7 +51,6 @@ Frame order on `03 Desktop` matters — judges read left to right:
 | Frame | Size | Notes |
 |---|---|---|
 | Desktop screen | **1440 × auto** | Content column 1120 wide, centred, 24px side padding |
-| Mobile screen | **390 × auto** | Single column, 20px side padding |
 | Cover board | 1920 × 1080 | For the deck and the Figma thumbnail |
 
 Set the content column as a 1120 fixed-width auto-layout frame inside each 1440 frame. Everything
@@ -235,11 +233,6 @@ read as a warning, not an archive.
 Title, lede, four filter chips, then `LedgerTable` with the six sample rows. Keep the row where
 *Meghna Traders & Suppliers* — the demo firm — is the winner. It shows the table includes you.
 
-### Mobile (`04 Mobile` page)
-Only `Tenders for you` and `Tender sheet` at 390 wide. `NoticeRow` stacks: score and days-left on
-one line, title, then the facts as two rows of two. On the ruler, drop the axis labels to three
-(`−18%`, `est.`, `+6%`) and keep all 31 marks.
-
 ---
 
 ## 7. Prototype wiring
@@ -286,10 +279,10 @@ Do it in this order. After step 4 the file is already worth submitting; everythi
 | 5 | `BidRuler` + `02 Tender sheet` | 60 min |
 | 6 | `03 My papers`, `04 Award history` | 40 min |
 | 7 | Prototype wiring + cover board + thumbnail | 25 min |
-| 8 | Mobile frames | 40 min |
 
-If time runs short, cut **step 8**, then the mobile mention in the deck. Never cut the bid ruler —
-it is the only screen that shows the AI doing something a human cannot do by hand.
+Desktop only for now — no mobile frames. If time runs short, thin out `04 Award history` to four
+table rows. Never cut the bid ruler: it is the only screen that shows the AI doing something a human
+cannot do by hand.
 
 ---
 
@@ -311,7 +304,7 @@ Prototype wiring last, by one person, once all four frames exist.
 
 ## 11. Before you submit
 
-- [ ] All four desktop frames complete, in user order, on `03 Desktop`
+- [ ] All four desktop frames complete, in user order, on `03 Desktop` (desktop only, no mobile)
 - [ ] The honesty banner is on every frame
 - [ ] Every money figure uses tabular numbers and matches `index.html` exactly
 - [ ] All 31 ruler marks present and inside the frame
