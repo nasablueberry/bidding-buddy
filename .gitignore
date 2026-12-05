@@ -9,3 +9,4 @@ docs/*.pptx
 .vercel
 .env*
 docs/*.docx
+docs/screenshots/
