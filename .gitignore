@@ -5,3 +5,6 @@ node_modules/
 # Deck exports live on Google Drive, not in the repo
 docs/*.pdf
 docs/*.pptx
+
+.vercel
+.env*
