@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bidding Buddy — Win Public Tenders, Keep Your Papers in Order</title>
+<meta name="description" content="One place for Bangladesh's public tenders: find the ones you qualify for, see what papers you are missing, and price your bid from published award history.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="mockup-flag" role="note">
+  Static mockup for Aethermind 2026 Round 1. Figures below are illustrative sample data, not live results.
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" fill="none"><rect x="1.5" y="1.5" width="25" height="25" stroke="currentColor" stroke-width="1.5"/><path d="M6 19.5 11 10l5 6 2-3.5 4 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/><circle cx="11" cy="10" r="1.6" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>Bidding Buddy</strong>
+        <span>Win public tenders, keep your papers in order</span>
+      </span>
+    </div>
+    <div class="firm">
+      <span class="firm-name">Meghna Traders &amp; Suppliers</span>
+      <span class="firm-meta">BIN 004219837‑0201 · Dhaka · Class C contractor</span>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap tabs-inner">
+    <button class="tab is-active" data-screen="tenders" aria-current="page">Tenders for you<span class="count">24</span></button>
+    <button class="tab" data-screen="detail">Tender sheet</button>
+    <button class="tab" data-screen="papers">My papers<span class="count count-warn">2</span></button>
+    <button class="tab" data-screen="awards">Award history</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- ===================== TENDERS ===================== -->
+  <section id="tenders" class="screen is-active">
+
+    <div class="screen-head">
+      <h1>24 open tenders match what your firm does</h1>
+      <p class="lede">We read every notice on e‑GP overnight and keep the ones you can actually bid for. Three close this week.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter tenders">
+      <button class="chip is-on">All 24</button>
+      <button class="chip">Closing this week <span>3</span></button>
+      <button class="chip">Papers ready <span>18</span></button>
+      <button class="chip">Needs documents <span>6</span></button>
+      <select class="chip chip-select" aria-label="Procuring agency">
+        <option>Every agency</option>
+        <option>Roads &amp; Highways Department</option>
+        <option>LGED</option>
+        <option>Bangladesh Water Development Board</option>
+        <option>DPHE</option>
+      </select>
+    </div>
+
+    <ol class="notices">
+
+      <li class="notice">
+        <div class="notice-score">
+          <span class="score">92</span>
+          <span class="score-label">fit</span>
+          <span class="score-bar"><i style="width:92%"></i></span>
+        </div>
+        <div class="notice-body">
+          <h2><a href="#" data-goto="detail">Periodic maintenance of Demra–Narayanganj link road, 4.2 km</a></h2>
+          <p class="agency">Roads &amp; Highways Department · Dhaka Zone · Package RHD/DZ‑2/2026‑27/W‑14</p>
+          <dl class="facts">
+            <div><dt>Official estimate</dt><dd>৳1.84 crore</dd></div>
+            <div><dt>Bid security</dt><dd>৳3,68,000</dd></div>
+            <div><dt>Method</dt><dd>Open Tender (OTM), national</dd></div>
+          </dl>
+          <p class="why">You match 8 of 8 requirements. You have done three RHD road packages above ৳1 crore.</p>
+        </div>
+        <div class="notice-side">
+          <p class="due due-soon"><strong>4 days left</strong><span>Closes 9 Dec, 2:00 PM</span></p>
+          <p class="ready ready-yes">All papers ready</p>
+          <a class="btn" href="#" data-goto="detail">Open tender sheet</a>
+        </div>
+      </li>
+
+      <li class="notice">
+        <div class="notice-score">
+          <span class="score">78</span>
+          <span class="score-label">fit</span>
+          <span class="score-bar"><i style="width:78%"></i></span>
+        </div>
+        <div class="notice-body">
+          <h2><a href="#" data-goto="detail">Construction of 2 deep tube wells with pump house, Keraniganj</a></h2>
+          <p class="agency">Department of Public Health Engineering · Package DPHE/DHK/2026/G‑07</p>
+          <dl class="facts">
+            <div><dt>Official estimate</dt><dd>৳62,40,000</dd></div>
+            <div><dt>Bid security</dt><dd>৳1,24,800</dd></div>
+            <div><dt>Method</dt><dd>Open Tender (OTM), national</dd></div>
+          </dl>
+          <p class="why">You match 6 of 8 requirements. Your VAT clearance expired on 30 November, and no similar water‑works contract is on file.</p>
+        </div>
+        <div class="notice-side">
+          <p class="due"><strong>11 days left</strong><span>Closes 16 Dec, 12:00 PM</span></p>
+          <p class="ready ready-no">2 documents missing</p>
+          <a class="btn btn-quiet" href="#" data-goto="papers">Fix my papers</a>
+        </div>
+      </li>
+
+      <li class="notice">
+        <div class="notice-score">
+          <span class="score">71</span>
+          <span class="score-label">fit</span>
+          <span class="score-bar"><i style="width:71%"></i></span>
+        </div>
+        <div class="notice-body">
+          <h2><a href="#" data-goto="detail">Supply of 1,200 m RCC pipe and fittings, Munshiganj Sadar</a></h2>
+          <p class="agency">Local Government Engineering Department · Package LGED/MUN/2026‑27/S‑31</p>
+          <dl class="facts">
+            <div><dt>Official estimate</dt><dd>৳41,90,000</dd></div>
+            <div><dt>Bid security</dt><dd>৳83,800</dd></div>
+            <div><dt>Method</dt><dd>Request for Quotation (RFQ)</dd></div>
+          </dl>
+          <p class="why">You match 7 of 8 requirements. Supply‑only package, so no equipment schedule is needed.</p>
+        </div>
+        <div class="notice-side">
+          <p class="due"><strong>18 days left</strong><span>Closes 23 Dec, 3:00 PM</span></p>
+          <p class="ready ready-yes">All papers ready</p>
+          <a class="btn btn-quiet" href="#" data-goto="detail">Open tender sheet</a>
+        </div>
+      </li>
+
+    </ol>
+
+    <p class="more"><a href="#">21 more tenders</a> · Yesterday we read 1,347 notices and set aside 24 for you.</p>
+  </section>
+
+  <!-- ===================== DETAIL ===================== -->
+  <section id="detail" class="screen">
+
+    <p class="crumb"><a href="#" data-goto="tenders">Tenders for you</a> → RHD/DZ‑2/2026‑27/W‑14</p>
+
+    <div class="screen-head">
+      <h1>Periodic maintenance of Demra–Narayanganj link road, 4.2 km</h1>
+      <p class="lede">Roads &amp; Highways Department, Dhaka Zone · Official estimate ৳1.84 crore · Closes 9 December, 2:00 PM</p>
+    </div>
+
+    <!-- HERO: the bid ruler -->
+    <div class="ruler-block">
+      <div class="ruler-head">
+        <h2>What has won packages like this one</h2>
+        <p>31 comparable RHD road‑maintenance awards between ৳1 crore and ৳3 crore, from the published award history. Each mark is one contract, placed by how far it sat from the official estimate.</p>
+      </div>
+
+      <div class="ruler" role="img" aria-label="Winning bids for comparable packages cluster between 6 and 11 percent below the official estimate. The predicted winning range for this tender is 7.4 to 10.2 percent below estimate, that is 1.65 to 1.70 crore taka.">
+        <div class="ruler-band" style="left:21%;width:19%">
+          <span class="band-label">Likely winning range</span>
+        </div>
+        <div class="ruler-axis">
+          <span class="tick" style="left:0%"><i></i><em>−18%</em></span>
+          <span class="tick" style="left:25%"><i></i><em>−12%</em></span>
+          <span class="tick" style="left:50%"><i></i><em>−6%</em></span>
+          <span class="tick" style="left:75%"><i></i><em>est.</em></span>
+          <span class="tick" style="left:100%"><i></i><em>+6%</em></span>
+        </div>
+        <div class="marks">
+          <span style="left:8%"></span><span style="left:14%"></span><span style="left:19%"></span>
+          <span style="left:22%"></span><span style="left:24%"></span><span style="left:26%"></span>
+          <span style="left:27%"></span><span style="left:29%"></span><span style="left:30%"></span>
+          <span style="left:31%"></span><span style="left:32%"></span><span style="left:33%"></span>
+          <span style="left:34%"></span><span style="left:35%"></span><span style="left:36%"></span>
+          <span style="left:37%"></span><span style="left:38%"></span><span style="left:39%"></span>
+          <span style="left:41%"></span><span style="left:43%"></span><span style="left:45%"></span>
+          <span style="left:48%"></span><span style="left:52%"></span><span style="left:55%"></span>
+          <span style="left:58%"></span><span style="left:61%"></span><span style="left:66%"></span>
+          <span style="left:70%"></span><span style="left:74%"></span><span style="left:79%"></span>
+          <span style="left:86%"></span>
+        </div>
+      </div>
+
+      <div class="ruler-read">
+        <p class="ruler-number">৳1.65 cr – ৳1.70 cr</p>
+        <p class="ruler-note">7.4% to 10.2% below the official estimate. Of the 31 comparable awards, 23 landed inside this window. Bid above ৳1.72 crore and only 4 of 31 past winners would have beaten you on price.</p>
+        <p class="ruler-how">Built from award records published by BPPA. <a href="#">See all 31 contracts</a></p>
+      </div>
+    </div>
+
+    <div class="two-col">
+
+      <div class="col">
+        <h2 class="col-head">Can you bid? <span class="col-tally">8 of 8 met</span></h2>
+        <ul class="checks">
+          <li class="ok"><span class="mark" aria-hidden="true">✓</span><div><strong>Trade licence, current</strong><span>Valid to 30 June 2027 · on file</span></div></li>
+          <li class="ok"><span class="mark" aria-hidden="true">✓</span><div><strong>VAT registration (BIN)</strong><span>004219837‑0201 · on file</span></div></li>
+          <li class="ok"><span class="mark" aria-hidden="true">✓</span><div><strong>Income tax clearance, latest year</strong><span>Assessment year 2025‑26 · on file</span></div></li>
+          <li class="ok"><span class="mark" aria-hidden="true">✓</span><div><strong>Bank solvency certificate, ৳45 lakh minimum</strong><span>City Bank, ৳62 lakh · issued 14 Nov</span></div></li>
+          <li class="ok"><span class="mark" aria-hidden="true">✓</span><div><strong>Similar work, one contract above ৳92 lakh</strong><span>Three on file. Strongest: RHD Savar overlay, ৳1.41 crore, 2024</span></div></li>
+          <li class="ok"><span class="mark" aria-hidden="true">✓</span><div><strong>Average annual turnover, ৳2.76 crore minimum</strong><span>৳4.10 crore across the last three years</span></div></li>
+          <li class="ok"><span class="mark" aria-hidden="true">✓</span><div><strong>Equipment: one paver, two rollers</strong><span>Owned, with registration papers on file</span></div></li>
+          <li class="ok"><span class="mark" aria-hidden="true">✓</span><div><strong>Bid security, ৳3,68,000</strong><span>Bank guarantee, 90 days validity</span></div></li>
+        </ul>
+        <p class="checks-note">We read these out of the tender document so you do not have to. Check them against the original before you submit.</p>
+      </div>
+
+      <div class="col">
+        <h2 class="col-head">Dates to keep</h2>
+        <ol class="dates">
+          <li><span class="when">Today</span><span class="what">Document download opens</span></li>
+          <li class="now"><span class="when">7 Dec, 11:00 AM</span><span class="what">Pre‑bid meeting, RHD Dhaka Zone office</span></li>
+          <li><span class="when">8 Dec</span><span class="what">Bank guarantee must be issued by this date</span></li>
+          <li class="last"><span class="when">9 Dec, 2:00 PM</span><span class="what">Bid submission closes</span></li>
+          <li><span class="when">9 Dec, 2:30 PM</span><span class="what">Bids opened publicly</span></li>
+        </ol>
+
+        <h2 class="col-head col-head-2">What this bid costs you</h2>
+        <dl class="costs">
+          <div><dt>Document fee</dt><dd>৳3,000</dd></div>
+          <div><dt>Bid security, 90 days</dt><dd>৳3,68,000 <span>blocked, returned after award</span></dd></div>
+          <div><dt>Bank guarantee charge</dt><dd>৳4,600 <span>approximate</span></dd></div>
+          <div class="total"><dt>Out of pocket</dt><dd>৳7,600</dd></div>
+        </dl>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== PAPERS ===================== -->
+  <section id="papers" class="screen">
+    <div class="screen-head">
+      <h1>Two papers need attention</h1>
+      <p class="lede">Keep every certificate in one place and we will tell you before it expires, not after a tender rejects you for it.</p>
+    </div>
+
+    <ul class="papers">
+      <li class="paper is-expired">
+        <div class="paper-main">
+          <h2>VAT clearance certificate</h2>
+          <p>Expired 30 November 2026 · 5 days ago</p>
+          <p class="paper-impact">Six open tenders ask for this, including the DPHE tube‑well package worth ৳62 lakh.</p>
+        </div>
+        <div class="paper-act">
+          <span class="stamp stamp-expired">Expired</span>
+          <a class="btn" href="#">How to renew</a>
+        </div>
+      </li>
+      <li class="paper is-soon">
+        <div class="paper-main">
+          <h2>Mushak‑6.3 return, November</h2>
+          <p>Due 15 December 2026 · 10 days left</p>
+          <p class="paper-impact">A missed monthly return puts your VAT clearance at risk, which in turn blocks tender eligibility.</p>
+        </div>
+        <div class="paper-act">
+          <span class="stamp stamp-soon">Due soon</span>
+          <a class="btn btn-quiet" href="#">Mark as filed</a>
+        </div>
+      </li>
+      <li class="paper">
+        <div class="paper-main">
+          <h2>Trade licence</h2>
+          <p>Valid to 30 June 2027 · Dhaka South City Corporation</p>
+        </div>
+        <div class="paper-act"><span class="stamp">On file</span></div>
+      </li>
+      <li class="paper">
+        <div class="paper-main">
+          <h2>Income tax clearance, 2025‑26</h2>
+          <p>Valid to 30 June 2027 · TIN 619 204 557 391</p>
+        </div>
+        <div class="paper-act"><span class="stamp">On file</span></div>
+      </li>
+      <li class="paper">
+        <div class="paper-main">
+          <h2>Bank solvency certificate</h2>
+          <p>Issued 14 November 2026 · City Bank PLC · ৳62 lakh</p>
+          <p class="paper-impact">Most agencies accept this for six months. Good until roughly 14 May 2027.</p>
+        </div>
+        <div class="paper-act"><span class="stamp">On file</span></div>
+      </li>
+      <li class="paper">
+        <div class="paper-main">
+          <h2>Completion certificates</h2>
+          <p>Three contracts · RHD Savar ৳1.41 cr, LGED Keraniganj ৳96 lakh, RHD Demra ৳1.12 cr</p>
+        </div>
+        <div class="paper-act"><span class="stamp">On file</span></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===================== AWARDS ===================== -->
+  <section id="awards" class="screen">
+    <div class="screen-head">
+      <h1>Who won what, and for how much</h1>
+      <p class="lede">Award records are public but scattered across thousands of pages. Here they are in one table you can search.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter awards">
+      <button class="chip is-on">Road maintenance</button>
+      <button class="chip">৳1 cr – ৳3 cr</button>
+      <button class="chip">Roads &amp; Highways Department</button>
+      <button class="chip">Last 24 months</button>
+    </div>
+
+    <table class="ledger">
+      <caption>31 comparable awards. Sample rows shown.</caption>
+      <thead>
+        <tr><th scope="col">Package</th><th scope="col">Agency</th><th scope="col">Winner</th><th scope="col" class="num">Estimate</th><th scope="col" class="num">Awarded</th><th scope="col" class="num">Gap</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>RHD/DZ‑2/2025‑26/W‑09</td><td>RHD Dhaka</td><td>Hasan Construction</td><td class="num">৳2.10 cr</td><td class="num">৳1.89 cr</td><td class="num down">−10.0%</td></tr>
+        <tr><td>RHD/DZ‑1/2025‑26/W‑22</td><td>RHD Dhaka</td><td>Meghna Traders &amp; Suppliers</td><td class="num">৳1.41 cr</td><td class="num">৳1.29 cr</td><td class="num down">−8.5%</td></tr>
+        <tr><td>RHD/NGJ/2025‑26/W‑04</td><td>RHD Narayanganj</td><td>Padma Builders</td><td class="num">৳1.76 cr</td><td class="num">৳1.60 cr</td><td class="num down">−9.1%</td></tr>
+        <tr><td>RHD/GZP/2024‑25/W‑17</td><td>RHD Gazipur</td><td>Sheba Enterprise</td><td class="num">৳2.54 cr</td><td class="num">৳2.36 cr</td><td class="num down">−7.1%</td></tr>
+        <tr><td>RHD/DZ‑2/2024‑25/W‑31</td><td>RHD Dhaka</td><td>Rupali Construction</td><td class="num">৳1.22 cr</td><td class="num">৳1.14 cr</td><td class="num down">−6.6%</td></tr>
+        <tr><td>RHD/MAN/2024‑25/W‑08</td><td>RHD Manikganj</td><td>Hasan Construction</td><td class="num">৳1.95 cr</td><td class="num">৳1.73 cr</td><td class="num down">−11.3%</td></tr>
+      </tbody>
+    </table>
+
+    <p class="more">Source: contract award and notification‑of‑award records published by the Bangladesh Public Procurement Authority.</p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p><strong>Bidding Buddy</strong> · Team Byzantines · Aethermind 2026, BRAC University Computer Club</p>
+    <p>Round 1 static mockup. No backend, database or model runs behind this page.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
