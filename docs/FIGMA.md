@@ -7,7 +7,7 @@ open both links side by side.
 
 - **Deployed mockup:** https://bidding-buddy-rouge.vercel.app
 - **Repo:** https://github.com/nasablueberry/bidding-buddy
-- **Figma file link:** _(paste here once created)_
+- **Figma file:** https://www.figma.com/design/Vp14zgVOijjJ2B0Kczl4RD  — built 5 Dec 2026
 
 > The Figma file is a design artifact, not product code. It stays out of the repo as a file — link to
 > it. Only this spec lives here.
@@ -57,12 +57,12 @@ script and loop over it.** Never hand-write repeated node creation.
 |---|---|---|---|
 | 1 | `create_new_file` | The file | `fileKey` |
 | 2 | `create_session` | — | `sessionId` — pass it to every later call, unchanged |
-| 3 | `use_figma` | 5 pages, 4 desktop frames with layout grids, all placeholders on | page + frame IDs |
+| 3 | `use_figma` | 3 pages, cover + 4 desktop frames with layout grids, placeholders on | page + frame IDs |
 | 4 | `use_figma` | Token collection (11 colours, 10 spacing, 2 radius) + 19 text styles, loop-generated | collection ID, counts |
 | 5 | `use_figma` | All 9 components with variants | component IDs, variant counts |
 | 6 | `use_figma` | `01 Tenders for you` + `04 Award history` (both list-shaped, same loop pattern) | frame IDs, row counts |
 | 7 | `use_figma` | `02 Tender sheet` + `03 My papers` | frame IDs, mark count = 31 |
-| 8 | `use_figma` | Foundations boards (§6), cover board, prototype reactions, placeholders off | IDs, reaction count |
+| 8 | `use_figma` | Foundations boards (§7), cover board, prototype reactions, placeholders off | IDs, reaction count |
 
 Then **one** `node.screenshot({scale: 0.5})` per desktop frame to verify. Four images, that's it.
 
@@ -98,7 +98,7 @@ Aim for these counts. All of them come out of loops, so they cost almost nothing
 | `04 Award history` | **12** table rows (not 6), 6 columns | `awards[]` array |
 | `02 Foundations` | 11 swatches, 19 type specimens, 9 component boards | loops over the token data |
 
-Roughly **450 nodes** in the finished file. That density is itself a presentation asset — a judge
+The file as built came to **652 nodes on the Screens page, 322 of them editable text**, with no rasterised images. That density is itself a presentation asset — a judge
 scrolling the Foundations page sees a design system, not four screens.
 
 ---
@@ -107,15 +107,15 @@ scrolling the Foundations page sees a design system, not four screens.
 
 One Figma Design file, named **Bidding Buddy — Aethermind 2026**.
 
+**The Figma Starter plan caps a file at three pages**, so the structure is:
+
 | Page | Holds |
 |---|---|
-| `01 Cover` | Title board, set as the file thumbnail |
-| `02 Foundations` | Token swatches, type specimen, component boards |
-| `03 Desktop` | The four screens, left to right in user order |
-| `04 Flow` | Prototype overview: the three-step journey, arrows labelled |
-| `99 Scratch` | Anything unfinished. Nothing on the other pages may be half-built. |
+| `01 Screens` | Cover board, then the four screens left to right in user order |
+| `02 Foundations` | Colour swatch board and the 20-style type specimen |
+| `03 Components` | The nine components with every variant |
 
-Frame order on `03 Desktop` matters — judges read left to right:
+Frame order on `01 Screens` matters — judges read left to right:
 `Tenders for you` → `Tender sheet` → `My papers` → `Award history`.
 
 **Frames:** desktop screens are **1440 × auto**, with a 1120-wide fixed auto-layout content column
@@ -400,14 +400,29 @@ implement. Items 4–8 can run alongside the build.
 
 ---
 
+## 11a. Build notes — things that bit, so they do not bite twice
+
+- **Starter plan: 3 pages maximum.** `figma.createPage()` throws on the fourth, and the whole script
+  rolls back — nothing persists. Plan the page structure around three.
+- **Paint-level `opacity` is ignored on a variable-bound paint.** `{...boundPaint, opacity: 0.07}`
+  renders fully opaque. Two things hit this: the ruler's winning band and the EXPIRED stamp. Fix is
+  to put the tint on its own rectangle and set **node** opacity, or leave the fill off and let the
+  stroke carry the shape.
+- **`figma.createAutoLayout()` frames default to opaque white.** Left alone they paint white boxes
+  over the paper background. 114 of them had to be cleared. The rule that caught every one without
+  touching a deliberate fill: *any solid fill not bound to a Tokens variable is Figma's default.*
+- **A tab cannot navigate to its own frame.** `setReactionsAsync` rejects the whole batch. Skip the
+  self-link; 27 reactions wire, 4 are skipped.
+- **`marginTop` does not exist on a frame.** Use the parent's `itemSpacing` or padding.
+
 ## 12. Before you submit
 
-- [ ] All four desktop frames complete, in user order, on `03 Desktop` (desktop only, no mobile)
+- [ ] All four desktop frames complete, in user order, on `01 Screens` (desktop only, no mobile)
 - [ ] The honesty banner is on every frame
 - [ ] Every money figure uses tabular numbers and matches `index.html` exactly
 - [ ] All 31 ruler marks present, inside the frame, and `markCount` returned 31
 - [ ] 6 notice rows, 6 paper rows, 12 award rows
-- [ ] Foundations page has all three boards
+- [ ] Foundations page has the swatch board and type specimen; Components page has all nine sets
 - [ ] No drop shadows; no radius above 2px; no colour outside the eleven tokens
 - [ ] Hind Siliguri applied to every sans text layer, not a fallback
 - [ ] Every `placeholder` set back to `false` — no leftover shimmer
