@@ -313,7 +313,7 @@ a:hover { color: var(--ink); }
 .pipe strong { font-size: 15px; font-weight: 600; }
 .pipe span:last-child { font-size: 14px; color: var(--ink-soft); }
 
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .card { background: var(--sheet); border: 1px solid var(--rule-soft); padding: 20px 20px 18px; }
 .card h3 { font-family: var(--serif); font-size: 19px; font-weight: 500; margin: 0 0 9px; }
 .card p { margin: 0 0 10px; font-size: 14.5px; color: var(--ink-soft); }

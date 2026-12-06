@@ -462,7 +462,7 @@
     </ol>
 
     <h2 class="col-head col-head-2">Where the AI sits</h2>
-    <p class="section-note">Three places, none of them a prompt wrapper around a chat model.</p>
+    <p class="section-note">Four places, none of them a prompt wrapper around a chat model.</p>
     <div class="cards">
       <div class="card">
         <h3>Requirement extraction</h3>
@@ -473,6 +473,12 @@
         <h3>Bid‑range prediction</h3>
         <p>A regression over published award outcomes, grouped by agency, work category and value band. It returns the window that comparable contracts actually closed in, not an opinion about what to bid.</p>
         <p class="card-check"><strong>How we check it:</strong> train on contracts awarded up to a cut‑off date, then predict contracts awarded after it and compare against the real winning price.</p>
+      </div>
+      <div class="card">
+        <h3>Onboarding by document</h3>
+        <p>Signing up is an upload, not a form. Trade licence, VAT certificate, TIN certificate and bank solvency letter are read by the same parser, and fill in the firm profile that every eligibility check runs on.</p>
+        <p class="card-check"><strong>How we check it:</strong> the extracted fields stay editable and show the line of the document they came from, so a misread is corrected in one click rather than hidden.</p>
+        <p class="card-check">NID‑verified identity is a later step, not a Round 1 claim. Access to the national NID database runs through a data‑sharing agreement we do not hold, so we do not depend on it.</p>
       </div>
       <div class="card">
         <h3>Fit scoring</h3>
