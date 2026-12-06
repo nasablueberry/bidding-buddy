@@ -31,6 +31,7 @@ this repository, and none will be committed before **11 December 2026, 12:00 PM*
 | Pitch deck content | [`docs/pitch-deck.md`](docs/pitch-deck.md) |
 | Video pitch script | [`docs/video-script.md`](docs/video-script.md) |
 | Figma design spec | [`docs/FIGMA.md`](docs/FIGMA.md) |
+| Full project context | [`docs/CONTEXT.md`](docs/CONTEXT.md) |
 
 Every number shown in the mockup is illustrative sample data, written directly into the HTML.
 Nothing on the page is computed, fetched or predicted.
