@@ -13,7 +13,7 @@ Team **Byzantines** · Track: Industry and Enterprise Automation · UN SDG targe
 |---|---|
 | Live prototype | https://bidding-buddy-rouge.vercel.app/ |
 | Figma prototype | https://www.figma.com/design/Vp14zgVOijjJ2B0Kczl4RD |
-| Video pitch | https://youtu.be/jRYrqQqK4_g |
+| Video pitch | https://youtu.be/Ma3L_DwJOiw |
 | This repository | https://github.com/nasablueberry/bidding-buddy |
 
 ---
