@@ -7,6 +7,17 @@ Team **Byzantines** · Track: Industry and Enterprise Automation · UN SDG targe
 
 ---
 
+## Round 1 submission links
+
+| | |
+|---|---|
+| Live prototype | https://bidding-buddy-rouge.vercel.app/ |
+| Figma prototype | https://www.figma.com/design/Vp14zgVOijjJ2B0Kczl4RD |
+| Video pitch | https://youtu.be/jRYrqQqK4_g |
+| This repository | https://github.com/nasablueberry/bidding-buddy |
+
+---
+
 ## Round 1 status
 
 This repository currently holds **only a static frontend mockup and documentation**, as required by
@@ -15,7 +26,7 @@ this repository, and none will be committed before **11 December 2026, 12:00 PM*
 
 | Item | Where |
 |---|---|
-| Static mockup | [`index.html`](index.html) |
+| Static mockup, five screens | [`index.html`](index.html) |
 | Styles and screen switching | [`assets/`](assets/) |
 | Pitch deck content | [`docs/pitch-deck.md`](docs/pitch-deck.md) |
 | Video pitch script | [`docs/video-script.md`](docs/video-script.md) |
@@ -117,7 +128,7 @@ Nothing here is implemented yet.
 
 | Member | Role | University |
 |---|---|---|
-| Md. Hemel Uddin Chowdhury | Team leader | — |
+| Md. Hemel Uddin Chowdhury | Team leader | BRAC University |
 | Naved Abrar Nibir | CSE | BRAC University |
 | Md. Rafi Uddin Auntik | CSE | BRAC University |
 | Ahnaf Tahmid Tausif | CSE | BRAC University |
