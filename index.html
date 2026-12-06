@@ -40,6 +40,7 @@
     <button class="tab" data-screen="detail">Tender sheet</button>
     <button class="tab" data-screen="papers">My papers<span class="count count-warn">2</span></button>
     <button class="tab" data-screen="awards">Award history</button>
+      <button class="tab" data-screen="how">How it works</button>
   </div>
 </nav>
 
@@ -54,22 +55,24 @@
     </div>
 
     <div class="filters" role="group" aria-label="Filter tenders">
-      <button class="chip is-on">All 24</button>
-      <button class="chip">Closing this week <span>3</span></button>
-      <button class="chip">Papers ready <span>18</span></button>
-      <button class="chip">Needs documents <span>6</span></button>
-      <select class="chip chip-select" aria-label="Procuring agency">
-        <option>Every agency</option>
-        <option>Roads &amp; Highways Department</option>
-        <option>LGED</option>
-        <option>Bangladesh Water Development Board</option>
-        <option>DPHE</option>
+      <button class="chip is-on" data-filter="all">All 8 shown</button>
+      <button class="chip" data-filter="week">Closing this week <span>3</span></button>
+      <button class="chip" data-filter="ready">Papers ready <span>5</span></button>
+      <button class="chip" data-filter="needs">Needs documents <span>3</span></button>
+      <select class="chip chip-select" data-agency aria-label="Procuring agency">
+        <option value="all">Every agency</option>
+        <option value="RHD">Roads &amp; Highways Department</option>
+        <option value="LGED">LGED</option>
+        <option value="BWDB">Bangladesh Water Development Board</option>
+        <option value="DPHE">DPHE</option>
       </select>
     </div>
 
+    <p class="result-line" data-result aria-live="polite">Showing all 8 of the 24 matched tenders.</p>
+
     <ol class="notices">
 
-      <li class="notice">
+      <li class="notice" data-tags="week ready RHD">
         <div class="notice-score">
           <span class="score">92</span>
           <span class="score-label">fit</span>
@@ -92,7 +95,7 @@
         </div>
       </li>
 
-      <li class="notice">
+      <li class="notice" data-tags="needs DPHE">
         <div class="notice-score">
           <span class="score">78</span>
           <span class="score-label">fit</span>
@@ -115,7 +118,7 @@
         </div>
       </li>
 
-      <li class="notice">
+      <li class="notice" data-tags="ready LGED">
         <div class="notice-score">
           <span class="score">71</span>
           <span class="score-label">fit</span>
@@ -138,9 +141,124 @@
         </div>
       </li>
 
+      <li class="notice" data-tags="week ready RHD">
+        <div class="notice-score">
+          <span class="score">88</span>
+          <span class="score-label">fit</span>
+          <span class="score-bar"><i style="width:88%"></i></span>
+        </div>
+        <div class="notice-body">
+          <h2><a href="#" data-goto="detail">Overlay and shoulder repair, Keraniganj–Dohar road, 2.6 km</a></h2>
+          <p class="agency">Roads &amp; Highways Department · Dhaka Zone · Package RHD/DZ‑1/2026‑27/W‑08</p>
+          <dl class="facts">
+            <div><dt>Official estimate</dt><dd>৳1.12 crore</dd></div>
+            <div><dt>Bid security</dt><dd>৳2,24,000</dd></div>
+            <div><dt>Method</dt><dd>Open Tender (OTM), national</dd></div>
+          </dl>
+          <p class="why">You match 8 of 8 requirements. Nearly the same scope as the RHD Savar overlay you finished in 2024.</p>
+        </div>
+        <div class="notice-side">
+          <p class="due due-soon"><strong>6 days left</strong><span>Closes 11 Dec, 2:00 PM</span></p>
+          <p class="ready ready-yes">All papers ready</p>
+          <a class="btn btn-quiet" href="#" data-goto="detail">Open tender sheet</a>
+        </div>
+      </li>
+
+      <li class="notice" data-tags="needs BWDB">
+        <div class="notice-score">
+          <span class="score">69</span>
+          <span class="score-label">fit</span>
+          <span class="score-bar"><i style="width:69%"></i></span>
+        </div>
+        <div class="notice-body">
+          <h2><a href="#" data-goto="papers">Re-sectioning of 1.8 km flood embankment, Munshiganj Sadar</a></h2>
+          <p class="agency">Bangladesh Water Development Board · Package BWDB/MUN/2026‑27/W‑12</p>
+          <dl class="facts">
+            <div><dt>Official estimate</dt><dd>৳88,60,000</dd></div>
+            <div><dt>Bid security</dt><dd>৳1,77,200</dd></div>
+            <div><dt>Method</dt><dd>Open Tender (OTM), national</dd></div>
+          </dl>
+          <p class="why">You match 6 of 8 requirements. No earth-work contract above ৳50 lakh is on file, and your VAT clearance expired on 30 November.</p>
+        </div>
+        <div class="notice-side">
+          <p class="due"><strong>9 days left</strong><span>Closes 14 Dec, 12:00 PM</span></p>
+          <p class="ready ready-no">2 documents missing</p>
+          <a class="btn btn-quiet" href="#" data-goto="papers">Fix my papers</a>
+        </div>
+      </li>
+
+      <li class="notice" data-tags="ready LGED">
+        <div class="notice-score">
+          <span class="score">74</span>
+          <span class="score-label">fit</span>
+          <span class="score-bar"><i style="width:74%"></i></span>
+        </div>
+        <div class="notice-body">
+          <h2><a href="#" data-goto="detail">Supply and installation of 40 solar street lights, Savar upazila</a></h2>
+          <p class="agency">Local Government Engineering Department · Package LGED/SAV/2026‑27/G‑19</p>
+          <dl class="facts">
+            <div><dt>Official estimate</dt><dd>৳37,50,000</dd></div>
+            <div><dt>Bid security</dt><dd>৳75,000</dd></div>
+            <div><dt>Method</dt><dd>Request for Quotation (RFQ)</dd></div>
+          </dl>
+          <p class="why">You match 7 of 8 requirements. Supply and install, so no turnover threshold applies at this value.</p>
+        </div>
+        <div class="notice-side">
+          <p class="due"><strong>21 days left</strong><span>Closes 26 Dec, 3:00 PM</span></p>
+          <p class="ready ready-yes">All papers ready</p>
+          <a class="btn btn-quiet" href="#" data-goto="detail">Open tender sheet</a>
+        </div>
+      </li>
+
+      <li class="notice" data-tags="week ready RHD">
+        <div class="notice-score">
+          <span class="score">66</span>
+          <span class="score-label">fit</span>
+          <span class="score-bar"><i style="width:66%"></i></span>
+        </div>
+        <div class="notice-body">
+          <h2><a href="#" data-goto="detail">Road marking, signage and guide posts, Gazipur–Kaliakair road</a></h2>
+          <p class="agency">Roads &amp; Highways Department · Gazipur · Package RHD/GZP/2026‑27/W‑05</p>
+          <dl class="facts">
+            <div><dt>Official estimate</dt><dd>৳29,80,000</dd></div>
+            <div><dt>Bid security</dt><dd>৳59,600</dd></div>
+            <div><dt>Method</dt><dd>Request for Quotation (RFQ)</dd></div>
+          </dl>
+          <p class="why">You match 8 of 8 requirements. Low value, but it closes in three days and your papers are already in order.</p>
+        </div>
+        <div class="notice-side">
+          <p class="due due-soon"><strong>3 days left</strong><span>Closes 8 Dec, 11:00 AM</span></p>
+          <p class="ready ready-yes">All papers ready</p>
+          <a class="btn btn-quiet" href="#" data-goto="detail">Open tender sheet</a>
+        </div>
+      </li>
+
+      <li class="notice" data-tags="needs BWDB">
+        <div class="notice-score">
+          <span class="score">61</span>
+          <span class="score-label">fit</span>
+          <span class="score-bar"><i style="width:61%"></i></span>
+        </div>
+        <div class="notice-body">
+          <h2><a href="#" data-goto="papers">Supply of 9,000 CC blocks for bank protection, Narayanganj</a></h2>
+          <p class="agency">Bangladesh Water Development Board · Package BWDB/NGJ/2026‑27/G‑22</p>
+          <dl class="facts">
+            <div><dt>Official estimate</dt><dd>৳54,20,000</dd></div>
+            <div><dt>Bid security</dt><dd>৳1,08,400</dd></div>
+            <div><dt>Method</dt><dd>Open Tender (OTM), national</dd></div>
+          </dl>
+          <p class="why">You match 5 of 8 requirements. This one needs a casting yard declaration and a VAT clearance you do not currently hold.</p>
+        </div>
+        <div class="notice-side">
+          <p class="due"><strong>25 days left</strong><span>Closes 30 Dec, 12:00 PM</span></p>
+          <p class="ready ready-no">3 documents missing</p>
+          <a class="btn btn-quiet" href="#" data-goto="papers">Fix my papers</a>
+        </div>
+      </li>
+
     </ol>
 
-    <p class="more"><a href="#">21 more tenders</a> · Yesterday we read 1,347 notices and set aside 24 for you.</p>
+    <p class="more"><a href="#">16 more tenders</a> · Yesterday we read 1,347 notices on e‑GP and set aside 24 that fit your firm.</p>
   </section>
 
   <!-- ===================== DETAIL ===================== -->
@@ -325,6 +443,63 @@
 
     <p class="more">Source: contract award and notification‑of‑award records published by the Bangladesh Public Procurement Authority.</p>
   </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section id="how" class="screen">
+    <div class="screen-head">
+      <h1>How this works, and what is real today</h1>
+      <p class="lede">Everything on the other three screens is sample data in a static page. This screen is the honest account: the system we are building, the part that exists now, and how we intend to prove the predictions are not guesses.</p>
+    </div>
+
+    <h2 class="col-head">The pipeline</h2>
+    <ol class="pipe">
+      <li><span class="pipe-n">1</span><strong>e‑GP notices</strong><span>Every tender notice published on the national portal, read overnight.</span></li>
+      <li><span class="pipe-n">2</span><strong>BPPA award records</strong><span>Who won, which package, at what price. Published since 2012.</span></li>
+      <li><span class="pipe-n">3</span><strong>Parser</strong><span>Eligibility criteria pulled out of Bangla and English tender documents.</span></li>
+      <li><span class="pipe-n">4</span><strong>PostgreSQL</strong><span>One row per tender, per requirement, per award. Joined to the firm profile.</span></li>
+      <li><span class="pipe-n">5</span><strong>Models</strong><span>Fit score against the firm. Bid range from comparable awards.</span></li>
+      <li><span class="pipe-n">6</span><strong>This dashboard</strong><span>Three answers: can I bid, what should I bid, what paper is missing.</span></li>
+    </ol>
+
+    <h2 class="col-head col-head-2">Where the AI sits</h2>
+    <p class="section-note">Three places, none of them a prompt wrapper around a chat model.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Requirement extraction</h3>
+        <p>Tender documents are PDFs written to no fixed template, in Bangla, English or both. The model reads the eligibility clauses into structured fields: turnover floor, similar‑work threshold, equipment, certificates.</p>
+        <p class="card-check"><strong>How we check it:</strong> hand‑label the criteria in 100 tender documents and measure field‑level accuracy against them.</p>
+      </div>
+      <div class="card">
+        <h3>Bid‑range prediction</h3>
+        <p>A regression over published award outcomes, grouped by agency, work category and value band. It returns the window that comparable contracts actually closed in, not an opinion about what to bid.</p>
+        <p class="card-check"><strong>How we check it:</strong> train on contracts awarded up to a cut‑off date, then predict contracts awarded after it and compare against the real winning price.</p>
+      </div>
+      <div class="card">
+        <h3>Fit scoring</h3>
+        <p>Ranks open tenders against the firm profile: what it has built, what it is worth, what paper it holds today. A tender the firm cannot legally win does not reach the top of the list.</p>
+        <p class="card-check"><strong>How we check it:</strong> every score breaks down into the requirements it passed and failed, so a wrong score is visible rather than mysterious.</p>
+      </div>
+    </div>
+
+    <h2 class="col-head col-head-2">What exists when</h2>
+    <table class="ledger build">
+      <thead>
+        <tr><th scope="col">Stage</th><th scope="col">What is true</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Today, Round 1</strong></td><td>This static mockup, a Figma prototype of every screen, and the market and award‑record research behind the numbers. No backend, no database, no model runs. The competition rules do not permit them before 11 December.</td></tr>
+        <tr><td><strong>11‑20 December</strong></td><td>Build phase. Scrapers for e‑GP notices and BPPA award records, the requirement parser, the PostgreSQL schema, the bid‑range model, and this dashboard wired to real data.</td></tr>
+        <tr><td><strong>21 December, Demo Day</strong></td><td>Live product on real tenders, and the bid‑range model run against contracts it has never seen, next to what those contracts actually sold for.</td></tr>
+        <tr><td><strong>Q1 2027</strong></td><td>Pilot with twenty contractors in Dhaka.</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="col-head col-head-2">Why we can prove it, and not just claim it</h2>
+    <p class="proof">Most prediction products cannot be checked by the person buying them. Ours can. BPPA publishes who won and at what price, so every prediction we make has a right answer sitting in the public record. We can hold out contracts, predict them, and show the error. On Demo Day that is what we intend to put on the screen.</p>
+
+    <p class="more">Sources: tender notices and contract award records published by the Bangladesh Public Procurement Authority, and the e‑GP portal. Market figures in our pitch deck come from BPPA, Transparency International Bangladesh and the World Bank Enterprise Survey.</p>
+  </section>
+
 
 </main>
 
