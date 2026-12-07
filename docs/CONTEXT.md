@@ -25,7 +25,7 @@ expiring.
 | Event | Aethermind 2026 — National Innovation Challenge |
 | Host | BRAC University Computer Club |
 | Team | **Byzantines** |
-| Members | Md. Hemel Uddin Chowdhury (lead), Naved Abrar Nibir, Md. Rafi Uddin Auntik, Ahnaf Tahmid Tausif |
+| Members | Md. Hemel Uddin Chowdhury (lead, `nasablueberry`), Naved Abrar Nibir (`nibear01`), Md. Rafi Uddin Auntik (`MDrafiuddinauntik`), Ahnaf Tahmid Tausif (`TahmidAhnaf2002`) |
 | Track | Industry and Enterprise Automation |
 | UN SDG | Target **9.3** — access for small-scale enterprises to markets and value chains |
 
@@ -295,11 +295,11 @@ those contracts actually sold for.
 
 ## 11. Open questions — please answer these
 
-1. **GitHub usernames** for Naved, Rafi and Tausif, so they can be added as collaborators before
-   11 December.
-2. **Who owns which piece** of the build phase list in §10?
-3. When are Round 1 results announced, and what exactly does Round 2 require?
-4. Does anyone have a real contact at a contracting firm who could sanity-check the pricing and
+1. **Who owns which piece** of the build phase list in §10?
+2. When are Round 1 results announced, and what exactly does Round 2 require?
+3. Does anyone have a real contact at a contracting firm who could sanity-check the pricing and
    tell us what they currently pay an agent? We could not find a published figure (§3).
-5. Is there a rulebook clause we have missed about editing the repo after Round 1 submission? We
+4. Is there a rulebook clause we have missed about editing the repo after Round 1 submission? We
    are going on §5.3 and the portal's "links will be locked" wording.
+
+(GitHub usernames are now in §1 and all three members have collaborator invites on the repo.)
